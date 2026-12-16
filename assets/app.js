@@ -34,8 +34,8 @@
 
   /* which compartments / legs, shared by the studio and the admin product form */
   const BAY = { door: 'Doors', drawer: 'Drawers', open: 'Open shelves', slide: 'Sliding doors', hang: 'Hanging rail', hole: 'Pigeonholes' };
-  const LAY = { desk: ['Drawers and legs', { 1: 'Mobile drawers, one side', 2: 'Mobile drawers, both sides', L3: 'Three fixed drawers', L2: 'Two fixed drawers', T: 'Steel legs, no drawers', 0: 'Panel legs, no drawers' }], table: ['Legs', { metal: 'Steel frame', loop: 'Steel loops', round: 'Round steel', panel: 'Panel' }], pedestal: ['Drawers', { 3: 'Three equal', 21: 'Two and a filing drawer' }], chair: ['Headrest', { task: 'Without', head: 'With' }] };
-  const START = { cabinet: 'door,drawer,open', desk: '1', table: 'metal', chair: 'task', pedestal: '3' };
+  const LAY = { desk: ['Drawers and legs', { 1: 'Mobile drawers, one side', 2: 'Mobile drawers, both sides', L3: 'Three fixed drawers', L2: 'Two fixed drawers', T: 'Steel legs, no drawers', 0: 'Panel legs, no drawers' }], curve: ['Short side', { M: 'Leg and mobile drawers', S: 'Four fixed drawers', 0: 'Steel leg', C: 'Round leg', RM: 'Mirrored, mobile drawers', RS: 'Mirrored, fixed drawers', R0: 'Mirrored, steel leg', RC: 'Mirrored, round leg' }], table: ['Legs', { metal: 'Steel frame', loop: 'Steel loops', round: 'Round steel', panel: 'Panel' }], pedestal: ['Drawers', { 3: 'Three equal', 21: 'Two and a filing drawer' }], chair: ['Headrest', { task: 'Without', head: 'With' }] };
+  const START = { cabinet: 'door,drawer,open', desk: '1', table: 'metal', chair: 'task', pedestal: '3', curve: 'M' };
   function options(form, base, changed) {
     const box = $('#lay'), hid = form.elements.layout, m = form.elements.model;
     const select = (o, val, label) => { const s = document.createElement('select'); if (label) s.setAttribute('aria-label', label); for (const k in o) s.add(new Option(o[k], k, false, String(val) === k)); return s; };
